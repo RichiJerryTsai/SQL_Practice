@@ -1,0 +1,3 @@
+ALTER AUTHORIZATION 
+ON DATABASE::SQLPractice_Normalize
+TO jerry;
